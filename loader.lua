@@ -66,19 +66,19 @@ local correctKeys = {
 }
 
 local supported = {
-    [3623096087] = "https://raw.githubusercontent.com/encrypted69420/encOP/refs/heads/main/Asteron%20Muscle%20Legends.txt",
+    [3623096087] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Muscle%20Legends.txt",
     [123104944483519] = "https://raw.githubusercontent.com/encrypted69420/encOP/refs/heads/main/Asteron%20Don't%20Trust%20Your%20Friends.txt",
     [142823291] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Murder%20Mystery%202.txt",
     [135856908115931] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Murderer%20VS%20Sheriff.txt",
-    [99577878024350] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Steal%20A%20Furry.txt",
-    [133151378618377] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Steal%20An%20Anime%20Pack.txt",
+    [99577878024350] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Steal%20A%20Furry.txt",
     [2753915549] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Blox%20Fruits.txt",
     [78490532994307] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Build%20An%20Ant%20Empire.txt",
     [16732694052] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Fisch.txt",
     [18687417158] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Forsaken.txt",
-    [6447798030] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Funky%20Friday.txt",
+    [6447798030] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Funky%20Friday.txt",
     [126987974021910] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Illegal%20Soccer.txt",
-    [77900175935766] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Survive%20Your%20Ideas.txt"
+    [77900175935766] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Survive%20Your%20Ideas.txt",
+    [1554960397] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Car%20Dealership%20Tycoon.txt"
 }
 
 local LocalPlayer = game.Players.LocalPlayer
