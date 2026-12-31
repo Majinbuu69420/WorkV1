@@ -78,7 +78,17 @@ local supported = {
     [6447798030] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Funky%20Friday.txt",
     [126987974021910] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Illegal%20Soccer.txt",
     [77900175935766] = "https://raw.githubusercontent.com/Majinbuu69420/Random/refs/heads/main/Asteron%20Survive%20Your%20Ideas.txt",
-    [1554960397] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Car%20Dealership%20Tycoon.txt"
+    [1554960397] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Car%20Dealership%20Tycoon.txt",
+    [2202352383] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Super%20Power%20Training%20Simulator.txt",
+    [15532962292] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Sol's%20RNG.txt",
+    [118004288206075] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20My%20Cookie%20Factory.txt",
+    [135856908115931] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Murderer%20VS%20Sheriff.txt",
+    [142823291] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Murder%20Mystery%202.txt",
+    [94217045453265] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Dueling%20Grounds.txt",
+    [123104944483519] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Don't%20Trust%20Your%20Friends.txt",
+    [18668065416] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Blue%20Lock%20Rivals.txt",
+    [93091759101123] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20Airdrop%20Arena.txt",
+    [96033388567901] = "https://raw.githubusercontent.com/Majinbuu69420/WorkV1/refs/heads/main/Asteron%20%2B1%20Loot%20Evo.txt"
 }
 
 local LocalPlayer = game.Players.LocalPlayer
